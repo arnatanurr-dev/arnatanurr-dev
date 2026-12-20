@@ -1,0 +1,134 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="310" viewBox="0 0 1200 310" fill="none">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1200" y2="310" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0b0b0e"/>
+      <stop offset="60%" stop-color="#101015"/>
+      <stop offset="100%" stop-color="#141418"/>
+    </linearGradient>
+
+    <radialGradient id="brassGlow" cx="85%" cy="18%" r="48%">
+      <stop offset="0%" stop-color="#c8a46b" stop-opacity="0.22"/>
+      <stop offset="55%" stop-color="#c8a46b" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#0b0b0e" stop-opacity="0"/>
+    </radialGradient>
+
+    <linearGradient id="sweepGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#c8a46b" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#c8a46b" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#c8a46b" stop-opacity="0"/>
+    </linearGradient>
+
+    <pattern id="gridPattern" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M 48 0 L 0 0 0 48" fill="none" stroke="#ffffff" stroke-opacity="0.032" stroke-width="1"/>
+    </pattern>
+
+    <clipPath id="cardClip">
+      <rect x="1" y="1" width="1198" height="308" rx="12"/>
+    </clipPath>
+  </defs>
+
+  <style>
+    .mono { font-family: 'SFMono-Regular', 'JetBrains Mono', 'Consolas', 'Liberation Mono', monospace; }
+    .serif { font-family: 'Georgia', 'Times New Roman', serif; }
+    .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+
+    @keyframes pulseDot {
+      0%, 100% { opacity: 1; transform: scale(1); }
+      50% { opacity: 0.35; transform: scale(0.82); }
+    }
+    @keyframes sweepLine {
+      0% { transform: translateX(-380px); opacity: 0; }
+      15% { opacity: 1; }
+      85% { opacity: 1; }
+      100% { transform: translateX(1240px); opacity: 0; }
+    }
+    @keyframes softGlow {
+      0%, 100% { opacity: 0.75; }
+      50% { opacity: 1; }
+    }
+    .pulse { transform-box: fill-box; transform-origin: center; animation: pulseDot 2.2s ease-in-out infinite; }
+    .sweep { animation: sweepLine 5.6s cubic-bezier(0.4, 0, 0.2, 1) infinite; }
+    .glow-anim { animation: softGlow 4.5s ease-in-out infinite; }
+  </style>
+
+  <!-- Base Obsidian Card -->
+  <g clip-path="url(#cardClip)">
+    <rect x="0" y="0" width="1200" height="310" fill="url(#bgGrad)"/>
+    <rect x="0" y="0" width="1200" height="310" fill="url(#gridPattern)"/>
+    <rect x="0" y="0" width="1200" height="310" fill="url(#brassGlow)" class="glow-anim"/>
+
+    <!-- Animated Top Brass Shimmer -->
+    <rect x="0" y="1" width="320" height="2" fill="url(#sweepGrad)" class="sweep"/>
+  </g>
+
+  <!-- Outer Hairline Border + Brass Corner Ticks -->
+  <rect x="1" y="1" width="1198" height="308" rx="12" stroke="#ffffff" stroke-opacity="0.1" stroke-width="1"/>
+  <path d="M 1 22 L 1 12 Q 1 1 12 1 L 26 1" stroke="#c8a46b" stroke-width="1.5" stroke-opacity="0.75" fill="none"/>
+  <path d="M 1174 1 L 1188 1 Q 1199 1 1199 12 L 1199 22" stroke="#c8a46b" stroke-width="1.5" stroke-opacity="0.75" fill="none"/>
+  <path d="M 1 288 L 1 298 Q 1 309 12 309 L 26 309" stroke="#c8a46b" stroke-width="1.5" stroke-opacity="0.45" fill="none"/>
+  <path d="M 1174 309 L 1188 309 Q 1199 309 1199 298 L 1199 288" stroke="#c8a46b" stroke-width="1.5" stroke-opacity="0.45" fill="none"/>
+
+  <!-- Top Status Pill -->
+  <rect x="44" y="34" width="398" height="28" rx="14" fill="#141418" stroke="#ffffff" stroke-opacity="0.1"/>
+  <circle cx="62" cy="48" r="3.8" fill="#c8a46b" class="pulse"/>
+  <text x="76" y="52" class="mono" font-size="10.5" letter-spacing="1.6" fill="#d1c5b5">AVAILABLE FOR PROJECTS · JAKARTA, ID · &lt; 24H</text>
+
+  <!-- Main Editorial Display Title -->
+  <text x="44" y="130" class="serif" font-size="56" font-weight="400" letter-spacing="-0.8" fill="#f4f2ed">
+    Arnata Nur Rasyid<tspan fill="#c8a46b">.</tspan>
+  </text>
+
+  <!-- Subtitle -->
+  <text x="46" y="166" class="sans" font-size="17" fill="#a8a59e" letter-spacing="0.2">
+    Creative Technologist  ·  AI Video Producer  ·  Full-Stack &amp; Mobile Developer
+  </text>
+
+  <!-- Subtle Horizontal Rule -->
+  <line x1="44" y1="204" x2="770" y2="204" stroke="#ffffff" stroke-opacity="0.08" stroke-width="1"/>
+
+  <!-- 4 Production Track Chips -->
+  <g transform="translate(44, 226)">
+    <rect x="0" y="0" width="166" height="44" rx="6" fill="#141418" stroke="#c8a46b" stroke-opacity="0.4"/>
+    <text x="14" y="19" class="mono" font-size="9.5" letter-spacing="1.2" fill="#c8a46b">TRACK 01</text>
+    <text x="14" y="35" class="mono" font-size="11" fill="#f4f2ed">AI Video Generation</text>
+
+    <rect x="178" y="0" width="174" height="44" rx="6" fill="#141418" stroke="#ffffff" stroke-opacity="0.1"/>
+    <text x="192" y="19" class="mono" font-size="9.5" letter-spacing="1.2" fill="#c8a46b">TRACK 02</text>
+    <text x="192" y="35" class="mono" font-size="11" fill="#f4f2ed">Code-Driven Motion</text>
+
+    <rect x="364" y="0" width="166" height="44" rx="6" fill="#141418" stroke="#ffffff" stroke-opacity="0.1"/>
+    <text x="378" y="19" class="mono" font-size="9.5" letter-spacing="1.2" fill="#c8a46b">TRACK 03</text>
+    <text x="378" y="35" class="mono" font-size="11" fill="#f4f2ed">AI Automation</text>
+
+    <rect x="542" y="0" width="184" height="44" rx="6" fill="#141418" stroke="#c8a46b" stroke-opacity="0.4"/>
+    <text x="556" y="19" class="mono" font-size="9.5" letter-spacing="1.2" fill="#c8a46b">TRACK 04</text>
+    <text x="556" y="35" class="mono" font-size="11" fill="#f4f2ed">Web &amp; Mobile Apps</text>
+  </g>
+
+  <!-- Right Studio Telemetry Panel -->
+  <g transform="translate(830, 34)">
+    <rect x="0" y="0" width="326" height="236" rx="8" fill="#141418" fill-opacity="0.9" stroke="#ffffff" stroke-opacity="0.1"/>
+    <text x="20" y="28" class="mono" font-size="10" letter-spacing="1.8" fill="#c8a46b">STUDIO TELEMETRY · 2026</text>
+    <line x1="20" y1="40" x2="306" y2="40" stroke="#ffffff" stroke-opacity="0.08"/>
+
+    <!-- 2x2 Metrics -->
+    <text x="20" y="76" class="serif" font-size="30" fill="#f4f2ed">40+</text>
+    <text x="20" y="95" class="mono" font-size="9.5" letter-spacing="0.8" fill="#9a9892">VIDEO PRODUCTIONS</text>
+
+    <text x="174" y="76" class="serif" font-size="30" fill="#c8a46b">9 / Day</text>
+    <text x="174" y="95" class="mono" font-size="9.5" letter-spacing="0.8" fill="#9a9892">AUTO PIPELINE</text>
+
+    <line x1="20" y1="114" x2="306" y2="114" stroke="#ffffff" stroke-opacity="0.08"/>
+
+    <text x="20" y="150" class="serif" font-size="30" fill="#f4f2ed">6 Apps</text>
+    <text x="20" y="169" class="mono" font-size="9.5" letter-spacing="0.8" fill="#9a9892">WEB &amp; FLUTTER</text>
+
+    <text x="174" y="150" class="serif" font-size="30" fill="#f4f2ed">26</text>
+    <text x="174" y="169" class="mono" font-size="9.5" letter-spacing="0.8" fill="#9a9892">ARCHIVED WORKS</text>
+
+    <line x1="20" y1="188" x2="306" y2="188" stroke="#ffffff" stroke-opacity="0.08"/>
+
+    <text x="20" y="216" class="mono" font-size="10.5" letter-spacing="1.4" fill="#d1c5b5">PORTFOLIO</text>
+    <text x="306" y="216" text-anchor="end" class="mono" font-size="11" letter-spacing="1.2" fill="#c8a46b">ARNATA.WEB.ID ↗</text>
+  </g>
+</svg>
