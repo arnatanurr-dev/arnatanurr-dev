@@ -1,0 +1,186 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="592" height="244" viewBox="0 0 592 244" role="img" aria-label="Most Used Languages — Arnata Nur Rasyid">
+  <defs>
+    <linearGradient id="lnBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b0b0e"/>
+      <stop offset="55%" stop-color="#101015"/>
+      <stop offset="100%" stop-color="#0c0b0e"/>
+    </linearGradient>
+    <linearGradient id="barShimmer" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#fff8e8" stop-opacity="0.78"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="lnGrid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M 28 0 L 0 0 0 28" fill="none" stroke="#ffffff" stroke-opacity="0.028" stroke-width="1"/>
+    </pattern>
+    <clipPath id="lnClip"><rect x="0" y="0" width="592" height="244" rx="16"/></clipPath>
+    <clipPath id="stackClip"><rect x="26" y="64" width="540" height="12" rx="6"/></clipPath>
+    <linearGradient id="lg0" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#c8a46b"/>
+      <stop offset="100%" stop-color="#ebd09c"/>
+    </linearGradient>
+    <clipPath id="lclip0">
+      <rect x="40" y="119" width="236.0" height="5" rx="2.5"/>
+    </clipPath>
+    <linearGradient id="lg1" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#7cb8d8"/>
+      <stop offset="100%" stop-color="#b4ddf2"/>
+    </linearGradient>
+    <clipPath id="lclip1">
+      <rect x="316" y="119" width="149.0" height="5" rx="2.5"/>
+    </clipPath>
+    <linearGradient id="lg2" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#b8926a"/>
+      <stop offset="100%" stop-color="#dfbe98"/>
+    </linearGradient>
+    <clipPath id="lclip2">
+      <rect x="40" y="165" width="44.8" height="5" rx="2.5"/>
+    </clipPath>
+    <linearGradient id="lg3" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#a9b87a"/>
+      <stop offset="100%" stop-color="#d2deaa"/>
+    </linearGradient>
+    <clipPath id="lclip3">
+      <rect x="316" y="165" width="31.5" height="5" rx="2.5"/>
+    </clipPath>
+    <linearGradient id="lg4" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#d4b468"/>
+      <stop offset="100%" stop-color="#f2d896"/>
+    </linearGradient>
+    <clipPath id="lclip4">
+      <rect x="40" y="211" width="26.0" height="5" rx="2.5"/>
+    </clipPath>
+    <linearGradient id="lg5" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#9d8ec7"/>
+      <stop offset="100%" stop-color="#c6bbe8"/>
+    </linearGradient>
+    <clipPath id="lclip5">
+      <rect x="316" y="211" width="26.0" height="5" rx="2.5"/>
+    </clipPath>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+
+      @keyframes stackWave {
+        0% { transform: translateX(0px); opacity: 0; }
+        18% { opacity: 0.95; }
+        75% { opacity: 0.95; }
+        100% { transform: translateX(660px); opacity: 0; }
+      }
+      @keyframes tileWave {
+        0% { transform: translateX(0px); opacity: 0; }
+        20% { opacity: 0.9; }
+        75% { opacity: 0.9; }
+        100% { transform: translateX(300px); opacity: 0; }
+      }
+      @keyframes topLine {
+        0% { transform: translateX(-180px); opacity: 0; }
+        25% { opacity: 0.5; }
+        75% { opacity: 0.5; }
+        100% { transform: translateX(640px); opacity: 0; }
+      }
+      .stack-shim { animation: stackWave 4.8s ease-in-out infinite; }
+      .tile-shim { animation: tileWave 4.4s ease-in-out infinite; }
+      .scan { animation: topLine 8.2s linear 1.5s infinite; }
+    </style>
+  </defs>
+
+  <g clip-path="url(#lnClip)">
+    <rect x="0" y="0" width="592" height="244" fill="url(#lnBg)"/>
+    <rect x="0" y="0" width="592" height="244" fill="url(#lnGrid)"/>
+    <rect class="scan" x="0" y="0" width="160" height="2" fill="#c8a46b"/>
+
+    <!-- Header -->
+    <text x="26" y="34" class="mono" font-size="10" font-weight="600" letter-spacing="1.5" fill="#c8a46b">06 · MOST USED LANGUAGES</text>
+    <text x="566" y="34" text-anchor="end" class="mono" font-size="9.5" letter-spacing="1.0" fill="#8f8c85">FULL-STACK · MOBILE · AI</text>
+    <line x1="26" y1="50" x2="566" y2="50" stroke="#ffffff" stroke-opacity="0.08" stroke-width="1"/>
+
+    <!-- Full-Width Stacked Language Spectrum Bar with Shimmer -->
+    <g clip-path="url(#stackClip)">
+      <rect x="26" y="64" width="540" height="12" fill="#18181f"/>
+        <rect x="26.00" y="64" width="250.56" height="12" fill="#ebd09c"/>
+        <rect x="276.56" y="64" width="158.22" height="12" fill="#b4ddf2"/>
+        <rect x="434.78" y="64" width="47.52" height="12" fill="#dfbe98"/>
+        <rect x="482.30" y="64" width="33.48" height="12" fill="#d2deaa"/>
+        <rect x="515.78" y="64" width="26.46" height="12" fill="#f2d896"/>
+        <rect x="542.24" y="64" width="23.76" height="12" fill="#c6bbe8"/>
+      <rect class="stack-shim" x="-84" y="63" width="110" height="14" fill="url(#barShimmer)"/>
+    </g>
+
+    <!-- 2x3 Recessed Glowing Language Tiles -->
+    <g>
+      <rect x="26" y="92" width="264" height="38" rx="9" fill="#14141a" stroke="#ffffff" stroke-opacity="0.065" stroke-width="1"/>
+      <circle cx="44" cy="107" r="3.2" fill="#ebd09c"/>
+      <text x="55" y="110.5" class="sans" font-size="11.5" font-weight="600" fill="#ece8df">TypeScript</text>
+      <text x="276" y="110.5" text-anchor="end" class="mono" font-size="11" font-weight="700" fill="#c8a46b">46.4%</text>
+
+      <rect x="40" y="119" width="236" height="5" rx="2.5" fill="#1d1d25"/>
+      <rect x="40" y="119" width="236.0" height="5" rx="2.5" fill="url(#lg0)"/>
+      <g clip-path="url(#lclip0)">
+        <rect class="tile-shim" style="animation-delay: 0.0s;" x="-30" y="118" width="64" height="7" fill="url(#barShimmer)"/>
+      </g>
+    </g>
+    <g>
+      <rect x="302" y="92" width="264" height="38" rx="9" fill="#14141a" stroke="#ffffff" stroke-opacity="0.065" stroke-width="1"/>
+      <circle cx="320" cy="107" r="3.2" fill="#b4ddf2"/>
+      <text x="331" y="110.5" class="sans" font-size="11.5" font-weight="600" fill="#ece8df">Dart / Flutter</text>
+      <text x="552" y="110.5" text-anchor="end" class="mono" font-size="11" font-weight="700" fill="#c8a46b">29.3%</text>
+
+      <rect x="316" y="119" width="236" height="5" rx="2.5" fill="#1d1d25"/>
+      <rect x="316" y="119" width="149.0" height="5" rx="2.5" fill="url(#lg1)"/>
+      <g clip-path="url(#lclip1)">
+        <rect class="tile-shim" style="animation-delay: 0.42s;" x="246" y="118" width="64" height="7" fill="url(#barShimmer)"/>
+      </g>
+    </g>
+    <g>
+      <rect x="26" y="138" width="264" height="38" rx="9" fill="#14141a" stroke="#ffffff" stroke-opacity="0.065" stroke-width="1"/>
+      <circle cx="44" cy="153" r="3.2" fill="#dfbe98"/>
+      <text x="55" y="156.5" class="sans" font-size="11.5" font-weight="600" fill="#ece8df">PostgreSQL / SQL</text>
+      <text x="276" y="156.5" text-anchor="end" class="mono" font-size="11" font-weight="700" fill="#c8a46b">8.8%</text>
+
+      <rect x="40" y="165" width="236" height="5" rx="2.5" fill="#1d1d25"/>
+      <rect x="40" y="165" width="44.8" height="5" rx="2.5" fill="url(#lg2)"/>
+      <g clip-path="url(#lclip2)">
+        <rect class="tile-shim" style="animation-delay: 0.84s;" x="-30" y="164" width="64" height="7" fill="url(#barShimmer)"/>
+      </g>
+    </g>
+    <g>
+      <rect x="302" y="138" width="264" height="38" rx="9" fill="#14141a" stroke="#ffffff" stroke-opacity="0.065" stroke-width="1"/>
+      <circle cx="320" cy="153" r="3.2" fill="#d2deaa"/>
+      <text x="331" y="156.5" class="sans" font-size="11.5" font-weight="600" fill="#ece8df">Python</text>
+      <text x="552" y="156.5" text-anchor="end" class="mono" font-size="11" font-weight="700" fill="#c8a46b">6.2%</text>
+
+      <rect x="316" y="165" width="236" height="5" rx="2.5" fill="#1d1d25"/>
+      <rect x="316" y="165" width="31.5" height="5" rx="2.5" fill="url(#lg3)"/>
+      <g clip-path="url(#lclip3)">
+        <rect class="tile-shim" style="animation-delay: 1.26s;" x="246" y="164" width="64" height="7" fill="url(#barShimmer)"/>
+      </g>
+    </g>
+    <g>
+      <rect x="26" y="184" width="264" height="38" rx="9" fill="#14141a" stroke="#ffffff" stroke-opacity="0.065" stroke-width="1"/>
+      <circle cx="44" cy="199" r="3.2" fill="#f2d896"/>
+      <text x="55" y="202.5" class="sans" font-size="11.5" font-weight="600" fill="#ece8df">JavaScript</text>
+      <text x="276" y="202.5" text-anchor="end" class="mono" font-size="11" font-weight="700" fill="#c8a46b">4.9%</text>
+
+      <rect x="40" y="211" width="236" height="5" rx="2.5" fill="#1d1d25"/>
+      <rect x="40" y="211" width="26.0" height="5" rx="2.5" fill="url(#lg4)"/>
+      <g clip-path="url(#lclip4)">
+        <rect class="tile-shim" style="animation-delay: 1.68s;" x="-30" y="210" width="64" height="7" fill="url(#barShimmer)"/>
+      </g>
+    </g>
+    <g>
+      <rect x="302" y="184" width="264" height="38" rx="9" fill="#14141a" stroke="#ffffff" stroke-opacity="0.065" stroke-width="1"/>
+      <circle cx="320" cy="199" r="3.2" fill="#c6bbe8"/>
+      <text x="331" y="202.5" class="sans" font-size="11.5" font-weight="600" fill="#ece8df">CSS / HTML</text>
+      <text x="552" y="202.5" text-anchor="end" class="mono" font-size="11" font-weight="700" fill="#c8a46b">4.4%</text>
+
+      <rect x="316" y="211" width="236" height="5" rx="2.5" fill="#1d1d25"/>
+      <rect x="316" y="211" width="26.0" height="5" rx="2.5" fill="url(#lg5)"/>
+      <g clip-path="url(#lclip5)">
+        <rect class="tile-shim" style="animation-delay: 2.1s;" x="246" y="210" width="64" height="7" fill="url(#barShimmer)"/>
+      </g>
+    </g>
+
+    <rect x="0.5" y="0.5" width="591" height="243" rx="16" fill="none" stroke="#ffffff" stroke-opacity="0.11" stroke-width="1"/>
+  </g>
+</svg>
