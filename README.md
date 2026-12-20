@@ -1,4 +1,4 @@
-<div align="center">
+﻿<div align="center">
   <a href="https://arnata.web.id">
     <img src="./assets/hero-banner.svg" alt="Arnata Nur Rasyid — Creative Technologist, AI Video Producer & Full-Stack/Mobile Developer" width="100%" />
   </a>
@@ -100,7 +100,7 @@ Informatics undergraduate at **Universitas Bina Sarana Informatika** based in **
 ### GitHub Telemetry & Contributions
 
 <div align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=arnatanurr-dev&show_icons=true&include_all_commits=true&count_private=true&bg_color=0b0b0e&title_color=c8a46b&icon_color=c8a46b&text_color=d1c5b5&border_color=26262c&border_radius=8" alt="Arnata GitHub Stats" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=arnatanurr-dev&show_icons=true&count_private=true&rank_icon=github&bg_color=0b0b0e&title_color=c8a46b&icon_color=c8a46b&text_color=d1c5b5&border_color=26262c&border_radius=8" alt="Arnata GitHub Stats" />
   <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=arnatanurr-dev&layout=compact&langs_count=6&bg_color=0b0b0e&title_color=c8a46b&text_color=d1c5b5&border_color=26262c&border_radius=8" alt="Arnata Top Languages" />
 
   <br /><br />
